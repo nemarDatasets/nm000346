@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Castillos et al. 2023, m-sequence c-VEP, 100% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",
-  "description": "EEG recordings from 12 healthy participants performing an offline 4-class code-modulated visual evoked potential (c-VEP) reactive BCI task. The study compares burst c-VEP and m-sequence stimulation at 100% and 40% amplitude depth. This subset contains the m-sequence condition at 100% amplitude depth. The data were recorded with a 32-channel system at 500 Hz and used to evaluate CNN-based classification with minimal calibration data, as well as user experience measures such as visual comfort.",
-  "methods_description": "EEG was recorded with a BrainProducts LiveAmp 32-channel active electrode system at 500 Hz. Participants focused on four targets cued sequentially in random order (0.5 s cue, 2.2 s stimulation, 0.7 s inter-trial interval) across 15 blocks of 4 trials per condition. Stimuli were shown on a 60 Hz LCD monitor. Decoding used a CNN with 250 ms sliding windows, and subjective ratings of comfort, tiredness and intrusiveness were collected.",
+  "description": "EEG dataset from a 4-class code-modulated visual evoked potential (c-VEP) reactive BCI study with 12 healthy participants. It compares m-sequence and burst c-VEP stimulation at 100% and 40% amplitude depth, and this subset contains the m-sequence code at 100% amplitude depth. Recordings used 32 channels at 500 Hz. The data support evaluation of CNN-based decoding with minimal calibration data and of user experience.",
+  "methods_description": "Offline 4-class c-VEP protocol with 12 participants. EEG was recorded with a BrainProducts LiveAmp (32 active electrodes, 500 Hz). Participants focused on four targets cued in random order (0.5 s cue, 2.2 s stimulation, 0.7 s inter-trial interval) across 15 blocks per condition. Stimuli were shown on a 60 Hz LCD monitor. Decoding used a CNN on 250 ms sliding windows, and subjective ratings of comfort, tiredness and intrusiveness were collected.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,15 +32,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+      "term": "reactive BCI"
     },
     {
       "term": "convolutional neural network"
-    },
-    {
-      "term": "reactive BCI"
     },
     {
       "term": "visual comfort"
@@ -89,10 +84,6 @@
       "funder_name": "Chair for Neuroadaptive Technology, Artificial and Natural Intelligence Toulouse Institute (ANITI), France"
     },
     {
-      "funder_name": "AID",
-      "award_title": "Powerbrain project"
-    },
-    {
       "funder_name": "AXA Research Fund",
       "award_title": "Chair for Neuroergonomics"
     },
@@ -107,17 +98,19 @@
     "eeg"
   ],
   "sizes": [
-    "350 MB (37 files)"
+    "522 MB (73 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".fdt",
     ".json",
     ".md",
     ".set",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "cc4f99ad9eea647d498acef96d8f06000ca04adad8a62861de909e828be86b7c"
+  "source_hash": "afe56cdaa7d944f907cf260c071cb9229a3154c660372fec83d7787fa11cedd3"
 }
